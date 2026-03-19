@@ -1,0 +1,210 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Employees>
+  <Employee employeeNumber="1002">
+    <lastName>Murphy</lastName>
+    <firstName>Diane</firstName>
+    <extension>x5800</extension>
+    <email>dmurphy@classicmodelcars.com</email>
+    <reportsTo>NULL</reportsTo>
+    <jobTitle>President</jobTitle>
+    <Office ofCode="1" ofCity="San Francisco" ofPhone="+1 650 219 4782" ofAdd1="100 Market Street" ofAdd2="Suite 300" ofState="CA" ofCountry="USA" ofPostalCode="94080" ofTerritory="NA"/>
+  </Employee>
+  <Employee employeeNumber="1056">
+    <lastName>Patterson</lastName>
+    <firstName>Mary</firstName>
+    <extension>x4611</extension>
+    <email>mpatterso@classicmodelcars.com</email>
+    <reportsTo>1002</reportsTo>
+    <jobTitle>VP Sales</jobTitle>
+    <Office ofCode="1" ofCity="San Francisco" ofPhone="+1 650 219 4782" ofAdd1="100 Market Street" ofAdd2="Suite 300" ofState="CA" ofCountry="USA" ofPostalCode="94080" ofTerritory="NA"/>
+  </Employee>
+  <Employee employeeNumber="1076">
+    <lastName>Firrelli</lastName>
+    <firstName>Jeff</firstName>
+    <extension>x9273</extension>
+    <email>jfirrelli@classicmodelcars.com</email>
+    <reportsTo>1002</reportsTo>
+    <jobTitle>VP Marketing</jobTitle>
+    <Office ofCode="1" ofCity="San Francisco" ofPhone="+1 650 219 4782" ofAdd1="100 Market Street" ofAdd2="Suite 300" ofState="CA" ofCountry="USA" ofPostalCode="94080" ofTerritory="NA"/>
+  </Employee>
+  <Employee employeeNumber="1143">
+    <lastName>Bow</lastName>
+    <firstName>Anthony</firstName>
+    <extension>x5428</extension>
+    <email>abow@classicmodelcars.com</email>
+    <reportsTo>1056</reportsTo>
+    <jobTitle>Sales Manager (NA)</jobTitle>
+    <Office ofCode="1" ofCity="San Francisco" ofPhone="+1 650 219 4782" ofAdd1="100 Market Street" ofAdd2="Suite 300" ofState="CA" ofCountry="USA" ofPostalCode="94080" ofTerritory="NA"/>
+  </Employee>
+  <Employee employeeNumber="1165">
+    <lastName>Jennings</lastName>
+    <firstName>Leslie</firstName>
+    <extension>x3291</extension>
+    <email>ljennings@classicmodelcars.com</email>
+    <reportsTo>1143</reportsTo>
+    <jobTitle>Sales Rep</jobTitle>
+    <Office ofCode="1" ofCity="San Francisco" ofPhone="+1 650 219 4782" ofAdd1="100 Market Street" ofAdd2="Suite 300" ofState="CA" ofCountry="USA" ofPostalCode="94080" ofTerritory="NA"/>
+  </Employee>
+  <Employee employeeNumber="1166">
+    <lastName>Thompson</lastName>
+    <firstName>Leslie</firstName>
+    <extension>x4065</extension>
+    <email>lthompson@classicmodelcars.com</email>
+    <reportsTo>1143</reportsTo>
+    <jobTitle>Sales Rep</jobTitle>
+    <Office ofCode="1" ofCity="San Francisco" ofPhone="+1 650 219 4782" ofAdd1="100 Market Street" ofAdd2="Suite 300" ofState="CA" ofCountry="USA" ofPostalCode="94080" ofTerritory="NA"/>
+  </Employee>
+  <Employee employeeNumber="1188">
+    <lastName>Firrelli</lastName>
+    <firstName>Julie</firstName>
+    <extension>x2173</extension>
+    <email>jfirrelli@classicmodelcars.com</email>
+    <reportsTo>1143</reportsTo>
+    <jobTitle>Sales Rep</jobTitle>
+    <Office ofCode="2" ofCity="Boston" ofPhone="+1 215 837 0825" ofAdd1="1550 Court Place" ofAdd2="Suite 102" ofState="MA" ofCountry="USA" ofPostalCode="02107" ofTerritory="NA"/>
+  </Employee>
+  <Employee employeeNumber="1216">
+    <lastName>Patterson</lastName>
+    <firstName>Steve</firstName>
+    <extension>x4334</extension>
+    <email>spatterson@classicmodelcars.com</email>
+    <reportsTo>1143</reportsTo>
+    <jobTitle>Sales Rep</jobTitle>
+    <Office ofCode="2" ofCity="Boston" ofPhone="+1 215 837 0825" ofAdd1="1550 Court Place" ofAdd2="Suite 102" ofState="MA" ofCountry="USA" ofPostalCode="02107" ofTerritory="NA"/>
+  </Employee>
+  <Employee employeeNumber="1286">
+    <lastName>Tseng</lastName>
+    <firstName>Foon Yue</firstName>
+    <extension>x2248</extension>
+    <email>ftseng@classicmodelcars.com</email>
+    <reportsTo>1143</reportsTo>
+    <jobTitle>Sales Rep</jobTitle>
+    <Office ofCode="3" ofCity="NYC" ofPhone="+1 212 555 3000" ofAdd1="523 East 53rd Street" ofAdd2="apt. 5A" ofState="NY" ofCountry="USA" ofPostalCode="10022" ofTerritory="NA"/>
+  </Employee>
+  <Employee employeeNumber="1323">
+    <lastName>Vanauf</lastName>
+    <firstName>George</firstName>
+    <extension>x4102</extension>
+    <email>gvanauf@classicmodelcars.com</email>
+    <reportsTo>1143</reportsTo>
+    <jobTitle>Sales Rep</jobTitle>
+    <Office ofCode="3" ofCity="NYC" ofPhone="+1 212 555 3000" ofAdd1="523 East 53rd Street" ofAdd2="apt. 5A" ofState="NY" ofCountry="USA" ofPostalCode="10022" ofTerritory="NA"/>
+  </Employee>
+  <Employee employeeNumber="1102">
+    <lastName>Bondur</lastName>
+    <firstName>Gerard</firstName>
+    <extension>x5408</extension>
+    <email>gbondur@classicmodelcars.com</email>
+    <reportsTo>1056</reportsTo>
+    <jobTitle>Sale Manager (EMEA)</jobTitle>
+    <Office ofCode="4" ofCity="Paris" ofPhone="+33 14 723 4404" ofAdd1="43 Rue Jouffroy D'abbans" ofAdd2="NULL" ofState="NULL" ofCountry="France" ofPostalCode="75017" ofTerritory="EMEA"/>
+  </Employee>
+  <Employee employeeNumber="1337">
+    <lastName>Bondur</lastName>
+    <firstName>Loui</firstName>
+    <extension>x6493</extension>
+    <email>lbondur@classicmodelcars.com</email>
+    <reportsTo>1102</reportsTo>
+    <jobTitle>Sales Rep</jobTitle>
+    <Office ofCode="4" ofCity="Paris" ofPhone="+33 14 723 4404" ofAdd1="43 Rue Jouffroy D'abbans" ofAdd2="NULL" ofState="NULL" ofCountry="France" ofPostalCode="75017" ofTerritory="EMEA"/>
+  </Employee>
+  <Employee employeeNumber="1370">
+    <lastName>Hernandez</lastName>
+    <firstName>Gerard</firstName>
+    <extension>x2028</extension>
+    <email>ghernande@classicmodelcars.com</email>
+    <reportsTo>1102</reportsTo>
+    <jobTitle>Sales Rep</jobTitle>
+    <Office ofCode="4" ofCity="Paris" ofPhone="+33 14 723 4404" ofAdd1="43 Rue Jouffroy D'abbans" ofAdd2="NULL" ofState="NULL" ofCountry="France" ofPostalCode="75017" ofTerritory="EMEA"/>
+  </Employee>
+  <Employee employeeNumber="1401">
+    <lastName>Castillo</lastName>
+    <firstName>Pamela</firstName>
+    <extension>x2759</extension>
+    <email>pcastillo@classicmodelcars.com</email>
+    <reportsTo>1102</reportsTo>
+    <jobTitle>Sales Rep</jobTitle>
+    <Office ofCode="4" ofCity="Paris" ofPhone="+33 14 723 4404" ofAdd1="43 Rue Jouffroy D'abbans" ofAdd2="NULL" ofState="NULL" ofCountry="France" ofPostalCode="75017" ofTerritory="EMEA"/>
+  </Employee>
+  <Employee employeeNumber="1702">
+    <lastName>Gerard</lastName>
+    <firstName>Martin</firstName>
+    <extension>x2312</extension>
+    <email>mgerard@classicmodelcars.com</email>
+    <reportsTo>1102</reportsTo>
+    <jobTitle>Sales Rep</jobTitle>
+    <Office ofCode="4" ofCity="Paris" ofPhone="+33 14 723 4404" ofAdd1="43 Rue Jouffroy D'abbans" ofAdd2="NULL" ofState="NULL" ofCountry="France" ofPostalCode="75017" ofTerritory="EMEA"/>
+  </Employee>
+  <Employee employeeNumber="1621">
+    <lastName>Nishi</lastName>
+    <firstName>Mami</firstName>
+    <extension>x101</extension>
+    <email>mnishi@classicmodelcars.com</email>
+    <reportsTo>1056</reportsTo>
+    <jobTitle>Sales Rep</jobTitle>
+    <Office ofCode="5" ofCity="Tokyo" ofPhone="+81 33 224 5000" ofAdd1="4-1 Kioicho" ofAdd2="NULL" ofState="Chiyoda-Ku" ofCountry="Japan" ofPostalCode="102-8578" ofTerritory="Japan"/>
+  </Employee>
+  <Employee employeeNumber="1625">
+    <lastName>Kato</lastName>
+    <firstName>Yoshimi</firstName>
+    <extension>x102</extension>
+    <email>ykato@classicmodelcars.com</email>
+    <reportsTo>1621</reportsTo>
+    <jobTitle>Sales Rep</jobTitle>
+    <Office ofCode="5" ofCity="Tokyo" ofPhone="+81 33 224 5000" ofAdd1="4-1 Kioicho" ofAdd2="NULL" ofState="Chiyoda-Ku" ofCountry="Japan" ofPostalCode="102-8578" ofTerritory="Japan"/>
+  </Employee>
+  <Employee employeeNumber="1088">
+    <lastName>Patterson</lastName>
+    <firstName>William</firstName>
+    <extension>x4871</extension>
+    <email>wpatterson@classicmodelcars.com</email>
+    <reportsTo>1056</reportsTo>
+    <jobTitle>Sales Manager (APAC)</jobTitle>
+    <Office ofCode="6" ofCity="Sydney" ofPhone="+61 2 9264 2451" ofAdd1="5-11 Wentworth Avenue" ofAdd2="Floor #2" ofState="NULL" ofCountry="Australia" ofPostalCode="NSW 2010" ofTerritory="APAC"/>
+  </Employee>
+  <Employee employeeNumber="1611">
+    <lastName>Fixter</lastName>
+    <firstName>Andy</firstName>
+    <extension>x101</extension>
+    <email>afixter@classicmodelcars.com</email>
+    <reportsTo>1088</reportsTo>
+    <jobTitle>Sales Rep</jobTitle>
+    <Office ofCode="6" ofCity="Sydney" ofPhone="+61 2 9264 2451" ofAdd1="5-11 Wentworth Avenue" ofAdd2="Floor #2" ofState="NULL" ofCountry="Australia" ofPostalCode="NSW 2010" ofTerritory="APAC"/>
+  </Employee>
+  <Employee employeeNumber="1612">
+    <lastName>Marsh</lastName>
+    <firstName>Peter</firstName>
+    <extension>x102</extension>
+    <email>pmarsh@classicmodelcars.com</email>
+    <reportsTo>1088</reportsTo>
+    <jobTitle>Sales Rep</jobTitle>
+    <Office ofCode="6" ofCity="Sydney" ofPhone="+61 2 9264 2451" ofAdd1="5-11 Wentworth Avenue" ofAdd2="Floor #2" ofState="NULL" ofCountry="Australia" ofPostalCode="NSW 2010" ofTerritory="APAC"/>
+  </Employee>
+  <Employee employeeNumber="1619">
+    <lastName>King</lastName>
+    <firstName>Tom</firstName>
+    <extension>x103</extension>
+    <email>tking@classicmodelcars.com</email>
+    <reportsTo>1088</reportsTo>
+    <jobTitle>Sales Rep</jobTitle>
+    <Office ofCode="6" ofCity="Sydney" ofPhone="+61 2 9264 2451" ofAdd1="5-11 Wentworth Avenue" ofAdd2="Floor #2" ofState="NULL" ofCountry="Australia" ofPostalCode="NSW 2010" ofTerritory="APAC"/>
+  </Employee>
+  <Employee employeeNumber="1501">
+    <lastName>Bott</lastName>
+    <firstName>Larry</firstName>
+    <extension>x2311</extension>
+    <email>lbott@classicmodelcars.com</email>
+    <reportsTo>1102</reportsTo>
+    <jobTitle>Sales Rep</jobTitle>
+    <Office ofCode="7" ofCity="London" ofPhone="+44 20 7877 2041" ofAdd1="25 Old Broad Street" ofAdd2="Level 7" ofState="NULL" ofCountry="UK" ofPostalCode="EC2N 1HN" ofTerritory="EMEA"/>
+  </Employee>
+  <Employee employeeNumber="1504">
+    <lastName>Jones</lastName>
+    <firstName>Barry</firstName>
+    <extension>x102</extension>
+    <email>bjones@classicmodelcars.com</email>
+    <reportsTo>1102</reportsTo>
+    <jobTitle>Sales Rep</jobTitle>
+    <Office ofCode="7" ofCity="London" ofPhone="+44 20 7877 2041" ofAdd1="25 Old Broad Street" ofAdd2="Level 7" ofState="NULL" ofCountry="UK" ofPostalCode="EC2N 1HN" ofTerritory="EMEA"/>
+  </Employee>
+</Employees>
